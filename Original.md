@@ -1,0 +1,1 @@
+The original code for the 1.5.2 version of the mod can be found at [sct's Repo](https://github.com/sct/HexxitGear). It was a great mod that never wound up being updated. So props to the author and I hope i am not stepping on any toes.
