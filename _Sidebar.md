@@ -1,1 +1,1 @@
-Home
+[Wiki Home](https://github.com/OG-Kloud/Hexxit-Gear/wiki/Hexxit-Gear-Revisited-Wiki)
